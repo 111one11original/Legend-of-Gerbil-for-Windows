@@ -1,5 +1,6 @@
 {
-  "name": "Legend of Gerbil",
+  "name": "legend-of-gerbil",
+  "productName": "Legend of Gerbil",
   "version": "1.0.0",
   "description": "Legend of Gerbil",
   "main": "main.js",
@@ -7,33 +8,22 @@
     "start": "electron .",
     "build": "electron-builder --win"
   },
+  "author": "The era of boxes",
+  "license": "MIT",
   "devDependencies": {
-    "electron": "^33.2.0",
+    "electron": "^28.0.0",
     "electron-builder": "^25.1.8"
   },
   "build": {
-    "appId": "com.LofG",
-    "productName": "Legend of Gerbil",
-    "directories": {
-      "output": "dist"
+    "appId": "com.example.legendofgerbil",
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico"
     },
     "files": [
       "index.html",
       "main.js",
-      "texture/**/*"
-    ],
-    "win": {
-      "target": [
-        {
-          "target": "nsis",
-          "arch": ["x64"]
-        }
-      ],
-      "icon": "build/icon.ico"
-    },
-    "nsis": {
-      "oneClick": false,
-      "allowToChangeInstallationDirectory": true
-    }
+      "textures/**/*"
+    ]
   }
 }
