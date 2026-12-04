@@ -8,22 +8,35 @@
     "start": "electron .",
     "build": "electron-builder --win"
   },
-  "author": "The era of boxes",
   "license": "MIT",
   "devDependencies": {
-    "electron": "^28.0.0",
+    "electron": "^28.3.3",
     "electron-builder": "^25.1.8"
   },
   "build": {
     "appId": "com.example.legendofgerbil",
-    "win": {
-      "target": "nsis",
-      "icon": "build/icon.ico"
+    "productName": "Legend of Gerbil",
+    "directories": {
+      "output": "dist"
     },
+    "publish": null,
     "files": [
       "index.html",
       "main.js",
       "textures/**/*"
-    ]
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
   }
 }
