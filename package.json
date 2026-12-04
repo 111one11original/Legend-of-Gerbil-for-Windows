@@ -23,7 +23,7 @@
     "files": [
       "index.html",
       "main.js",
-      "textures/**/*"
+      "texture/**/*"
     ],
     "win": {
       "target": [
